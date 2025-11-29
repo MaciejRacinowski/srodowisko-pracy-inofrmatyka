@@ -1,0 +1,75 @@
++--------------------------------------------------------------------+
+|                    Strona: Niższe ligi piłkarskie                  |
++--------------------------------------------------------------------+
+
+Użytkownicy:
+    [Kibic]    [Klub]    [Organizator]    [Administrator/Redaktor]
+         \         |            |                  /
+            \        |            |                 /
+             v       v            v                v
++--------------------------------------------------------------+
+|                         Frontend (RESPONSYWNY)               |
+| - HTML/CSS/JS (React/Vue lub server-rendered)                |
+| - Widok: lista lig, terminarze, tabele, profil drużyny       |
+| - Filtry: województwo / poziom                              |
+| - Formularz logowania / subskrypcje                          |
++--------------------------------------------------------------+
+                                                 |
+                                                 | REST API (CRUD meczów, drużyn, lig)
+                                                 v
++--------------------------------------------------------------+
+|                         Backend (API)                        |
+| - Node.js/Express lub Python/Flask lub PHP/Laravel           |
+| - Role: administrator, redaktor, użytkownik                  |
+| - Logika: import CSV/JSON, walidacja wyników, aktualizacja    |
+|   tabel ligowych, obliczanie statystyk                        |
+| - Powiadomienia: e-mail / web-push (opcjonalnie)             |
++--------------------------------------------------------------+
+            |                          |                      |
+            |                          |                      |
+            v                          v                      v
++-----------+            +-----------------+      +-----------------+
+|   Baza    |<-----------|  Import CSV/    |      |  Zewnętrzne API |
+| danych:   |    (zapisy,|  JSON / manual  |      |  lokalnych ser-  |
+| PostgreSQL|    odczyty)|  wprowadzanie   |      |  wisów / feedy   |
+|  lub MySQL|            |  przez admina   |      |  (jeśli dostępne)|
++-----------+            +-----------------+      +-----------------+
+            ^
+            |
+            | Wyzwalanie aktualizacji tabel i statystyk
+            | (po wprowadzeniu wyników)
+            v
++--------------------------------------------------------------+
+|                    Generator tabel ligowych                  |
+| - Automatyczne obliczenia: punkty, bramki, bilans, kolejność |
++--------------------------------------------------------------+
+
+Panel administracyjny:
+    - Dostęp: role administratora / redaktora
+    - Funkcje: wprowadzanie wyników, korekty, import plików,
+        zarządzanie ligami, zatwierdzanie danych
+
+MVP (minimum funkcjonalne):
+    1) Lista lig + terminarze
+    2) Wprowadzanie wyników przez admina
+    3) Automatyczne generowanie tabel
+    4) Responsywny frontend + prosty panel admina
+
+Wdrożenie (sugerowane):
+    [Analiza wymagań] -> [Backend + API + frontend podstawowy] ->
+    [Panel admina] -> [Testy, optymalizacja, wdrożenie]
+
+Aspekty prawne i prywatność:
+    - Przechowywać tylko niezbędne dane kontaktowe
+    - Zgody na przetwarzanie danych, polityka prywatności
+    - Zgoda na użycie nazw/logotypów klubów
+
+Rozszerzenia możliwe:
+    - Rozszerzone statystyki zawodników
+    - Transmisje na żywo / relacje tekstowe
+    - System społecznościowy / ankiety
+    - Aplikacja mobilna
+
+Legenda:
+    -> przepływ danych / żądania
+    [BOX] komponenty systemu
