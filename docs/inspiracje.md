@@ -1,1 +1,14 @@
-
+# Inspiracje projektu:
+- **Lokalni kibice i wolontariusze śledzący rozgrywki amatorskie**
+- **Serwisy wynikowe i archiwa ligowe (np. 90minut.pl jako wzorzec zawartości)**
+- Lokalni organizatorzy i ZPN-y (dane i struktura rozgrywek)
+- OpenFootball (repozytoria z danymi meczów jako wzór formatu)
+- Publiczne API / serwisy danych piłkarskich (przykładowe wzorce integracji)
+- **Flashscore / LiveScore (szybkość aktualizacji i czytelność wyników)**
+- Aplikacje PWA / mobilne (mobilny-first, offline/cache)
+- Biblioteki UI i responsywne frameworki (Bootstrap, Tailwind, wzorce projektowe)
+- Architektury API i CRUD (RESTful backend: Node.js/Express, Flask, Laravel)
+- System ról i autoryzacji (panel admina, poziomy uprawnień)
+- **Powiadomienia web push / e-mail (subskrypcje drużyn i lig)**
+- Prywatność i zgodność prawna (minimalizacja danych, regulaminy)
+- Przykłady open-source paneli administracyjnych i generatorów tabel ligowych
